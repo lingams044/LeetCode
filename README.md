@@ -10,6 +10,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0228-summary-ranges](https://github.com/lingams044/LeetCode/tree/main/LeetCode/Easy/0228-summary-ranges/) | Easy |
 | [0238-product-of-array-except-self](https://github.com/lingams044/LeetCode/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0283-move-zeroes](https://github.com/lingams044/LeetCode/tree/main/0283-move-zeroes/) | Easy |
+| [0905-sort-array-by-parity](https://github.com/lingams044/LeetCode/tree/main/0905-sort-array-by-parity/) | Easy |
 | [1848-minimum-distance-to-the-target-element](https://github.com/lingams044/LeetCode/tree/main/1848-minimum-distance-to-the-target-element/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/lingams044/LeetCode/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2515-shortest-distance-to-target-string-in-a-circular-array](https://github.com/lingams044/LeetCode/tree/main/LeetCode/Easy/2515-shortest-distance-to-target-string-in-a-circular-array/) | Easy |
@@ -78,6 +79,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0905-sort-array-by-parity](https://github.com/lingams044/LeetCode/tree/main/0905-sort-array-by-parity/) | Easy |
 | [3731-find-missing-elements](https://github.com/lingams044/LeetCode/tree/main/LeetCode/Easy/3731-find-missing-elements/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
@@ -87,5 +89,6 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0283-move-zeroes](https://github.com/lingams044/LeetCode/tree/main/0283-move-zeroes/) | Easy |
+| [0905-sort-array-by-parity](https://github.com/lingams044/LeetCode/tree/main/0905-sort-array-by-parity/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/lingams044/LeetCode/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 <!---LeetCode Topics End-->
