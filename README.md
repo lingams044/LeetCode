@@ -11,6 +11,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0228-summary-ranges](https://github.com/lingams044/LeetCode/tree/main/LeetCode/Easy/0228-summary-ranges/) | Easy |
 | [0238-product-of-array-except-self](https://github.com/lingams044/LeetCode/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0283-move-zeroes](https://github.com/lingams044/LeetCode/tree/main/0283-move-zeroes/) | Easy |
+| [0739-daily-temperatures](https://github.com/lingams044/LeetCode/tree/main/0739-daily-temperatures/) | Medium |
 | [0905-sort-array-by-parity](https://github.com/lingams044/LeetCode/tree/main/0905-sort-array-by-parity/) | Easy |
 | [1848-minimum-distance-to-the-target-element](https://github.com/lingams044/LeetCode/tree/main/1848-minimum-distance-to-the-target-element/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/lingams044/LeetCode/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
@@ -33,6 +34,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0020-valid-parentheses](https://github.com/lingams044/LeetCode/tree/main/LeetCode/Easy/0020-valid-parentheses/) | Easy |
 | [0071-simplify-path](https://github.com/lingams044/LeetCode/tree/main/LeetCode/Medium/0071-simplify-path/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/lingams044/LeetCode/tree/main/LeetCode/Easy/0144-binary-tree-preorder-traversal/) | Easy |
+| [0739-daily-temperatures](https://github.com/lingams044/LeetCode/tree/main/0739-daily-temperatures/) | Medium |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/lingams044/LeetCode/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 ## Tree
 | Problem Name | Difficulty |
@@ -93,4 +95,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0283-move-zeroes](https://github.com/lingams044/LeetCode/tree/main/0283-move-zeroes/) | Easy |
 | [0905-sort-array-by-parity](https://github.com/lingams044/LeetCode/tree/main/0905-sort-array-by-parity/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/lingams044/LeetCode/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
+## Monotonic Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0739-daily-temperatures](https://github.com/lingams044/LeetCode/tree/main/0739-daily-temperatures/) | Medium |
 <!---LeetCode Topics End-->
